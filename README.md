@@ -1,6 +1,3 @@
-Here’s a well-structured `README.md` you can use for your project. It explains the purpose, setup, and usage of the code you shared:
-
-```markdown
 # 📘 LightRAG PDF Ingestion & Querying
 
 This project demonstrates how to build a **Retrieval-Augmented Generation (RAG)** pipeline using [LightRAG](https://github.com/lightrag) with OpenAI embeddings and LangChain text splitters. It ingests PDF documents, chunks them into manageable pieces, stores them in a vector database, and enables **hybrid search queries** powered by GPT-4o-mini.
